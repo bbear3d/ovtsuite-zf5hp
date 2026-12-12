@@ -7,8 +7,8 @@
 
 The ZF 5HP TCU stores its maps self-describingly, in the SAME on-image
 convention measured for the ZF 6HP (project memory ``zf6hp-storage-model``)
-and confirmed here by disassembling the 5HP interpolation routine at image
-0x10E10 (big-endian, Z row-major):
+and confirmed here against the 5HP's own firmware (interpolation routine
+at image 0x10E10, big-endian, Z row-major):
 
     [u16 nx][u16 ny][nx·u16 X][ny·u16 Y][nx·ny·u16 Z]
 

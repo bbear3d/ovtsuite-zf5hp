@@ -19,7 +19,7 @@ from ..modules import api as _api
 
 #: The module's own version (independent of the app's); bump on any change.
 MODULE = _api.ModuleSpec(
-    id="zf5hp", name="ZF 5HP", version="0.1.0",
+    id="zf5hp", name="ZF 5HP", version="0.1.1",
     platforms=("zf5hp",),
     capabilities=(_api.CHECKSUM, _api.DEFINITIONS),
     build=".session5hp:build",
